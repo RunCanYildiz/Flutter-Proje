@@ -12,7 +12,7 @@ class UzayKesifApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Uzay Keşif Uygulaması',
+      title: 'Gezegen Keşifcim',
       theme: ThemeData(
         brightness: Brightness.dark,
         scaffoldBackgroundColor: const Color(0xFF07111F),
